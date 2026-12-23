@@ -2,6 +2,7 @@
 
 An intelligent agent-based travel planning and road trip recommendation system built with interactive Google Maps, Gemini AI (`@google/genai` Interactions API), Google Maps Grounding, budget analytics, Google Sign-In, and PostgreSQL persistence.
 
+Project URL: https://roadtrip-ai-9336.ai.studio/
 ## Overview
 
 Google Maps AI lets travelers describe a trip in natural language or enter structured preferences (origin, destination, duration, dates, budget, travelers, transport mode, food, and lodging) to generate realistic day-by-day itineraries plotted directly on an interactive Google Map.
